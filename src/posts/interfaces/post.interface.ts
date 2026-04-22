@@ -3,8 +3,6 @@ export interface Post{
     title:string;
     content:string;
     authorName:string;
-    cretedAt:Date;
-    updatedAt?:Date;
-
-    
+    createdAt:Date;
+    updatedAt?:Date;  
 }
